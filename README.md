@@ -1,6 +1,6 @@
-# Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
+# Ex.04 - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 09-12-2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -31,12 +31,15 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+<img width="1049" height="960" alt="EMBD 4 CHAIR COLOUR" src="https://github.com/user-attachments/assets/aecc34c7-46ef-4a05-aa91-70e59ded5e3b" />
 
 ### Output:
+<img width="1184" height="858" alt="EMPD CHAIR POSI" src="https://github.com/user-attachments/assets/54e0f667-8383-47dc-8c2d-c71b7c8da6bf" />
 
 
-### Name:
-### Register Number:
+
+### Name: Ariya A
+### Register Number:26009918
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
