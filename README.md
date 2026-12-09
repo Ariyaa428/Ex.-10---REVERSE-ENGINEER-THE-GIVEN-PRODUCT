@@ -31,11 +31,12 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
-<img width="1049" height="960" alt="EMBD 4 CHAIR COLOUR" src="https://github.com/user-attachments/assets/aecc34c7-46ef-4a05-aa91-70e59ded5e3b" />
+<img width="1049" height="770" alt="EMBD 4 CHAIR COLOUR" src="https://github.com/user-attachments/assets/707ab8fc-e35a-41cc-a796-902989a4c543" />
+
+
 
 ### Output:
-<img width="1184" height="858" alt="EMPD CHAIR POSI" src="https://github.com/user-attachments/assets/54e0f667-8383-47dc-8c2d-c71b7c8da6bf" />
-
+<img width="1016" height="858" alt="EMPD CHAIR POSI" src="https://github.com/user-attachments/assets/e35a9493-a173-4c43-9a3b-a0c1a24a113c" />
 
 
 ### Name: Ariya A
